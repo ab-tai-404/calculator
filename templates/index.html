@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+        <h1>Bonjour {{ name }} !</h1>
+
+
+    <form action="/" method="GET">
+        <label for="num1">Entrer Le premier numéro </label>
+        <input type="text" id="num1" name="input" placeholder="Enter first number">
+        <br>
+        <label for="num2">Entrer le deuxième numéro      </label>
+        <input type="text" id="num2" name="input" placeholder="Enter second number">
+        <br>
+        <label for="opr">Choisissez l'opération : </label>
+        <select id="opr" >
+            <option value="+">Addition : +</option>
+            <option value="-">Soustraction : -</option>
+            <option value="*">Multiplication : x</option>
+            <option value="/">Division : ÷</option>
+            <h1>Bonjour {{ name }} !</h1>
+        </select>
+        <br>
+          <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>
